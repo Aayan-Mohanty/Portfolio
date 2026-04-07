@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aayan Mohanty | Portfolio</title>
+    <!-- Use recommended Google Fonts: Inter and JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Aayan<span>.</span></a>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Parallax Background Orbs -->
+    <div class="bg-orb orb-1" id="orb1"></div>
+    <div class="bg-orb orb-2" id="orb2"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="greeting">Hi, I'm</h2>
+                <h1 class="name">Aayan Mohanty</h1>
+                <h3 class="tagline">I build <span id="typing-text"></span><span class="cursor">|</span></h3>
+                <p class="description">
+                    A passionate developer and computer science student blending technology and science dedicated to digital experiences.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#skills" class="btn btn-primary">My Skills</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container glass-card reveal">
+                <div class="about-text">
+                    <p>
+                        I am Aayan Mohanty, an enthusiastic computer science student and software developer. My journey into technology started with a fascination for how the web works, which evolved into a deep passion for full-stack development and solving real-world problems.
+                    </p>
+                    <p>
+                        Passionate about system design, API development, and front-end performance optimization. In my free time, I enjoy spending time listening to music, debating and quizzing
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="5">0</h3>
+                            <p>Projects Built</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="2">0</h3>
+                            <p>Hackathons</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline reveal">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="timeline-degree">Bachelor of Technology in Computer Science</h3>
+                        <p class="timeline-institution">Vellore Institute of Technology, Vellore</p>
+                        <p class="timeline-description">Specializing in Blockchain Technologies.</p>
+                    </div>
+                </div>
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3 class="timeline-degree">Higher Secondary Education</h3>
+                        <p class="timeline-institution">Accord School, Tirupati</p>
+                        <p class="timeline-description"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid reveal">
+                <div class="skill-category glass-card text-skills">
+                    
+                    <div class="skill-group">
+                        <h3><i class="fa-solid fa-code"></i> Languages</h3>
+                        <p>Python, JavaScript, HTML, CSS, R, MATLAB, SQL</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3><i class="fa-solid fa-layer-group"></i> Frameworks & Libraries</h3>
+                        <p>ReactJS, Node.js, Express.js, FastAPI, TensorFlow, Scikit-learn</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3><i class="fa-solid fa-database"></i> Databases & Cloud</h3>
+                        <p>Firestore, REST APIs</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3><i class="fa-solid fa-wrench"></i> Tools</h3>
+                        <p>GitHub, MS Excel (Data Analysis)</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3><i class="fa-solid fa-brain"></i> Core Areas</h3>
+                        <p>AI, Machine Learning, Model Training, Model Evaluation, API Development</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container reveal">
+                <div class="contact-info glass-card">
+                    <h3>Let's Connect</h3>
+                    <p>Whether you have a question, a project idea, or just want to say Hi, I'll try my best to get back to you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>aayanm0hanty11@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Tirupati, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Aayan-Mohanty" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/aayan-mohanty-6782a6329/" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <form id="contact-form" class="contact-form glass-card">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" class="form-control" placeholder=" " required>
+                        <label for="name" class="form-label">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" class="form-control" placeholder=" " required>
+                        <label for="email" class="form-label">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" class="form-control" rows="5" placeholder=" " required></textarea>
+                        <label for="message" class="form-label">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div class="form-status" id="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Aayan<span>.</span></div>
+            <p>Designed and built using HTML, CSS, and JS.</p>
+            <p class="copyright">&copy; <span id="current-year"></span> Aayan Mohanty. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
