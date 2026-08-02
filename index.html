@@ -3,200 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aayan Mohanty | Portfolio</title>
-    <!-- Use recommended Google Fonts: Inter and JetBrains Mono -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Aayan Mohanty - Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">Aayan<span>.</span></a>
-            <button class="hamburger" id="hamburger">
-                <i class="fas fa-bars"></i>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <header>
+        <h1>Aayan Mohanty[cite: 1]</h1>
+        <p class="contact-info">
+            Vellore, Tamil Nadu, India[cite: 1] | 
+            <a href="mailto:aayanmohanty11@gmail.com">aayanmohanty11@gmail.com</a>[cite: 1] | 
+            +91-9325592216[cite: 1]
+        </p>
+        <p>Bachelor of Technology in Computer Science Engineering (Blockchain Technology)[cite: 1]</p>
+    </header>
 
-    <!-- Parallax Background Orbs -->
-    <div class="bg-orb orb-1" id="orb1"></div>
-    <div class="bg-orb orb-2" id="orb2"></div>
-
-    <!-- Main Content -->
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <h2 class="greeting">Hi, I'm</h2>
-                <h1 class="name">Aayan Mohanty</h1>
-                <h3 class="tagline">I build <span id="typing-text"></span><span class="cursor">|</span></h3>
-                <p class="description">
-                    A passionate developer and computer science student blending technology and science dedicated to digital experiences.
-                </p>
-                <div class="cta-buttons">
-                    <a href="#skills" class="btn btn-primary">My Skills</a>
-                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
-                </div>
-                <span>Scroll Down</span>
+    <div class="container">
+        <!-- Work Experience Section -->
+        <section>
+            <h2 class="section-title">Experience</h2>
+            <div class="glass-card fade-in">
+                <h3>Research Intern | Indian Statistical Institute, Chennai[cite: 1]</h3>
+                <p class="date-text"><em>May 2026 - July 2026[cite: 1]</em></p>
+                <ul>
+                    <li>Engineered Kolmogorov-Arnold Network (KAN) data models under Dr. Sujata Ghosh and Dr. Sudheesh K.K. to evaluate theoretical games, significantly optimizing time complexity and approximation metrics.[cite: 1]</li>
+                </ul>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="about section">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-container glass-card reveal">
-                <div class="about-text">
-                    <p>
-                        I am Aayan Mohanty, an enthusiastic computer science student and software developer. My journey into technology started with a fascination for how the web works, which evolved into a deep passion for full-stack development and solving real-world problems.
-                    </p>
-                    <p>
-                        Passionate about system design, API development, and front-end performance optimization. In my free time, I enjoy spending time listening to music, debating and quizzing
-                    </p>
-                    <div class="stats-grid">
-                        <div class="stat-item">
-                            <h3 class="counter" data-target="5">0</h3>
-                            <p>Projects Built</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3 class="counter" data-target="2">0</h3>
-                            <p>Hackathons</p>
-                        </div>
-                    </div>
+        <!-- Technical Projects Section -->
+        <section>
+            <h2 class="section-title">Technical Projects</h2>
+            
+            <div class="glass-card fade-in">
+                <h3>Indic Political Sentiment Dashboard & NLP Pipeline[cite: 1]</h3>
+                <p class="date-text"><em>Feb 2026 - Apr 2026[cite: 1]</em></p>
+                <div class="tags">
+                    <span class="tag">Python[cite: 1]</span><span class="tag">PyTorch[cite: 1]</span><span class="tag">Hugging Face (MURIL)[cite: 1]</span><span class="tag">Flask[cite: 1]</span><span class="tag">IndicNLP[cite: 1]</span><span class="tag">HTML5/CSS3/JS[cite: 1]</span>
                 </div>
+                <ul>
+                    <li>Fine-tuned Google's MuRIL model to classify complex code-mixed Hinglish and pure Devanagari political text with high accuracy.[cite: 1]</li>
+                    <li>Developed a full-stack Flask application to annotate real-world political milestones against live sentiment data.[cite: 1]</li>
+                    <li>Engineered a custom NLP pipeline using IndicNLP to protect Devanagari Unicode ranges and handle regional stopwords.[cite: 1]</li>
+                </ul>
+            </div>
+
+            <div class="glass-card fade-in">
+                <h3>FinGuide: Personal Budget Planner[cite: 1]</h3>
+                <p class="date-text"><em>Jan 2026 - Mar 2026[cite: 1]</em></p>
+                <div class="tags">
+                    <span class="tag">React.js[cite: 1]</span><span class="tag">Chart.js[cite: 1]</span><span class="tag">Tailwind CSS[cite: 1]</span><span class="tag">Vite[cite: 1]</span>
+                </div>
+                <ul>
+                    <li>Architected a responsive financial dashboard featuring real-time data visualization via Chart.js for dynamic expense tracking and budget allocation.[cite: 1]</li>
+                    <li>Developed specialized financial modules, including a Splitwise-style bill splitter and an Indian Income Tax estimator with automated slab-based calculations.[cite: 1]</li>
+                </ul>
+            </div>
+
+            <div class="glass-card fade-in">
+                <h3>Recursion Tree Visualizer[cite: 1]</h3>
+                <p class="date-text"><em>Dec 2025 - Feb 2026[cite: 1]</em></p>
+                <div class="tags">
+                    <span class="tag">React.js[cite: 1]</span><span class="tag">Tailwind CSS[cite: 1]</span><span class="tag">Framer Motion[cite: 1]</span><span class="tag">JavaScript (ES6+)[cite: 1]</span>
+                </div>
+                <ul>
+                    <li>Engineered an interactive rendering engine using React.js to visualize recursive execution trees for complex algorithms.[cite: 1]</li>
+                    <li>Implemented dynamic, step-by-step animations to illustrate sub-problem decomposition, recursive depth, and the merging of returned values.[cite: 1]</li>
+                    <li>Developed interface featuring real-time state tracking and navigable execution timelines to help students bridge the gap between pseudocode and abstract logic.[cite: 1]</li>
+                </ul>
+            </div>
+
+            <div class="glass-card fade-in">
+                <h3>AI-Powered Geo-Boundary Intrusion Detection System[cite: 1]</h3>
+                <p class="date-text"><em>Aug 2025 - Oct 2025[cite: 1]</em></p>
+                <div class="tags">
+                    <span class="tag">ESP32[cite: 1]</span><span class="tag">TinyML[cite: 1]</span><span class="tag">TensorFlow Lite Micro[cite: 1]</span><span class="tag">Arduino IDE[cite: 1]</span>
+                </div>
+                <ul>
+                    <li>Implemented real-time GPS geofencing to continuously monitor geographic coordinates and trigger immediate audio-visual alerts upon boundary violations.[cite: 1]</li>
+                    <li>Developed an offline TinyML model using TensorFlow Lite Micro to classify movement trajectories as safe or drift-prone based on historical GPS data.[cite: 1]</li>
+                </ul>
             </div>
         </section>
 
+        <!-- Technical Skills Section -->
+        <section>
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="glass-card fade-in" style="color: var(--text-secondary);">
+                <p><strong class="skill-category">Programming Languages:</strong> C, C++, Python, Java, Verilog HDL, MATLAB, R, Assembly (8051), HTML, CSS, JavaScript[cite: 1]</p>
+                <p><strong class="skill-category">Technical Skills:</strong> Statistical Modelling, Data Analysis and Visualization, Algorithmic Modelling, Data Architecture[cite: 1]</p>
+                <p><strong class="skill-category">Core Areas:</strong> AI, Machine Learning, Model Training and Evaluation, API Development, Full-Stack Development, Natural Language Processing[cite: 1]</p>
+            </div>
+        </section>
+        
         <!-- Education Section -->
-        <section id="education" class="education section">
+        <section>
             <h2 class="section-title">Education</h2>
-            <div class="timeline reveal">
-                <!-- Timeline Item 1 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3 class="timeline-degree">Bachelor of Technology in Computer Science</h3>
-                        <p class="timeline-institution">Vellore Institute of Technology, Vellore</p>
-                        <p class="timeline-description">Specializing in Blockchain Technologies.</p>
-                    </div>
-                </div>
-                <!-- Timeline Item 2 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3 class="timeline-degree">Higher Secondary Education</h3>
-                        <p class="timeline-institution">Accord School, Tirupati</p>
-                        <p class="timeline-description"></p>
-                    </div>
-                </div>
+            <div class="glass-card fade-in">
+                <h3>Vellore Institute of Technology, Vellore[cite: 1]</h3>
+                <p class="edu-text">
+                    Bachelor of Technology in Computer Science Engineering (Blockchain Technology)[cite: 1]<br>
+                    <strong>Expected Graduation:</strong> May 2028 | <strong>CGPA:</strong> 8.95[cite: 1]
+                </p>
+            </div>
+            <div class="glass-card fade-in">
+                <h3>Accord School, Tirupati[cite: 1]</h3>
+                <p class="edu-text">Central Board of Secondary Education - Class 12: 93.8% (2024)[cite: 1]</p>
+            </div>
+            <div class="glass-card fade-in">
+                <h3>Edify School, Tirupati[cite: 1]</h3>
+                <p class="edu-text">Central Board of Secondary Education - Class 10: 97.6% (2022)[cite: 1]</p>
             </div>
         </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="skills section">
-            <h2 class="section-title">My Skills</h2>
-            <div class="skills-grid reveal">
-                <div class="skill-category glass-card text-skills">
-                    
-                    <div class="skill-group">
-                        <h3><i class="fa-solid fa-code"></i> Languages</h3>
-                        <p>Python, JavaScript, HTML, CSS, R, MATLAB, SQL</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3><i class="fa-solid fa-layer-group"></i> Frameworks & Libraries</h3>
-                        <p>ReactJS, Node.js, Express.js, FastAPI, TensorFlow, Scikit-learn</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3><i class="fa-solid fa-database"></i> Databases & Cloud</h3>
-                        <p>Firestore, REST APIs</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3><i class="fa-solid fa-wrench"></i> Tools</h3>
-                        <p>GitHub, MS Excel (Data Analysis)</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h3><i class="fa-solid fa-brain"></i> Core Areas</h3>
-                        <p>AI, Machine Learning, Model Training, Model Evaluation, API Development</p>
-                    </div>
-                    
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact section">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-container reveal">
-                <div class="contact-info glass-card">
-                    <h3>Let's Connect</h3>
-                    <p>Whether you have a question, a project idea, or just want to say Hi, I'll try my best to get back to you!</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fa-solid fa-envelope"></i>
-                            <span>aayanm0hanty11@gmail.com</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fa-solid fa-location-dot"></i>
-                            <span>Tirupati, India</span>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/Aayan-Mohanty" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/aayan-mohanty-6782a6329/" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                
-                <form id="contact-form" class="contact-form glass-card">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" class="form-control" placeholder=" " required>
-                        <label for="name" class="form-label">Your Name</label>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" class="form-control" placeholder=" " required>
-                        <label for="email" class="form-label">Your Email</label>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" class="form-control" rows="5" placeholder=" " required></textarea>
-                        <label for="message" class="form-label">Your Message</label>
-                    </div>
-                    <button type="submit" class="btn btn-primary submit-btn">
-                        <span>Send Message</span>
-                        <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                    <div class="form-status" id="form-status"></div>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">Aayan<span>.</span></div>
-            <p>Designed and built using HTML, CSS, and JS.</p>
-            <p class="copyright">&copy; <span id="current-year"></span> Aayan Mohanty. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Script -->
-    <script src="script.js"></script>
+    </div>
 </body>
 </html>
